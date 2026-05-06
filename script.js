@@ -45,7 +45,8 @@ function choixdelordinateur(pierre, feuille, ciseaux) {
 
 
 
-    Math.floor(1.3);
+    let nbrpioch = Math.floor(Math.random() * 3)
+    return nbrpioch
 
 
 
@@ -60,18 +61,18 @@ function choixdelordinateur(pierre, feuille, ciseaux) {
 // Chiffre
 // choix de l'ordi
 
-function convertir(chiffre) {
-    
+function convertir(nbrpioch) {
+
     let choixdelordinateur;
-    
-    
-    if (chiffre === 0) {
-         choixdelordinateur = "ciseaux"
-    }else if (chiffre === 1){
-        choixdelordinateur = "feuille"
-    }else{
-         choixdelordinateur = "pierre"
-         return choixdelordinateur
+
+
+    if (nbrpioch === 0) {
+        return = "ciseaux"
+    } else if (nbrpioch === 1) {
+        return = "feuille"
+    } else {
+        choixdelordinateur = "pierre"
+        return choixdelordinateur
     }
 
 
@@ -88,11 +89,31 @@ function convertir(chiffre) {
 
 // comparer le chiffre de l ordi et de l'ordinateur
 // Choix de l ordinateur et du joueur
-// 
+// message annoncant le vainqueur
 
 
-function Comparaison(choixdelordinateur,choixdujoueur){
-    if(choixdelordinateur === )
+function Comparaison(choixdelordinateur, choixdujoueur) {
+    // si les choix sont les meme
+    
+    if (choixdelordinateur === choixdujoueur) {
+        return "egalite"
+    }
+
+    // joueur choisi ciseaux et ordi papier
+    
+    {else if (choixdujoueur === "ciseaux" && choixdelordinateur === "papier") 
+    { return "tu as gagné"}
+
+    else if 
+
+
+
+}
+
+
+
+
+
 }
 
 
@@ -100,13 +121,42 @@ function Comparaison(choixdelordinateur,choixdujoueur){
 
 
 
-
-
-
-
-
-
 // Affichage du gagnant
+
+
+
+function jouer(){
+    let choixjou = choixdujoueur;
+    let choix
+}
+
+
+
+
+// l'ordinateur pioche nbr aleatoire
+// role : choisir un nbr entre 1 et 20
+// parametre : non
+//return : la reponse du joueur
+function nbrAleatoire(){}
+
+
+
+
+
+
+
+
+
+
+// demander au joueur de deviner
+
+// indique a l utilisateur plus haut ou plus bas en fonction de sa reponse
+
+
+
+
+
+
 
 
 
